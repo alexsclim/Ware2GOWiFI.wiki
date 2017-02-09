@@ -4,12 +4,14 @@ User sends current location to the server and gets location id, location name an
 POST /nearby  
 data -> user_id, latitude, longitude  
 ```
-response: 
+response data: 
     location = {    
         location_id,  
         location_name,     
-        description,  
-        review = { review, user_id } 
+        description
     }  
-```
+```  
+  
+Actual format (EX):  
+```"~@#{1}||#{MacLeod Building}||{This is a cool place}^&"```
 ### 
