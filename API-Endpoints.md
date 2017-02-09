@@ -36,6 +36,5 @@ No Response data
   
 No Request data  
   
-```  
 Response format (Example):  
-"~@review%||1||JuicyWei||I like it here||review%||2||Bobby||NO GOOD^&"
+```"~@review%||1||JuicyWei||I like it here||review%||2||Bobby||NO GOOD^&"```
