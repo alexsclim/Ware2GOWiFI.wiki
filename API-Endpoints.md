@@ -34,7 +34,23 @@ No Response data
   
 ### Get Reviews  
   
+GET /review
+  
 No Request data  
   
 Response format (Example):  
-```"~@review%||1||JuicyWei||I like it here||review%||2||Bobby||NO GOOD^&"```
+```"~@review%||1||JuicyWei||I like it here||review%||2||Bobby||NO GOOD^&"```  
+  
+### Get Hot
+  
+GET /hot  
+  
+```
+  Request data: {
+    latitude,
+    longitude
+  }  
+```  
+  
+Response format (Example):  
+```"~@1MacLeod Building||This is a cool place^&"```  
