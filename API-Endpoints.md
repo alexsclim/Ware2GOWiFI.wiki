@@ -1,1 +1,1 @@
-Welcome to the Ware2GOWiFI wiki!
+User sends current location to the server and gets building id, building name and description back.
