@@ -13,7 +13,7 @@ POST /nearby
 ```  
   
 Response format (Example):  
-```"~@1||MacLeod Building||This is a cool place^&"```
+```"~@1MacLeod Building||This is a cool place^&"```
 ###  
   
 ### Send Review  
@@ -30,4 +30,12 @@ Request data: {
   }
 ```  
   
-No Response  
+No Response data  
+  
+### Get Reviews  
+  
+No Request data  
+  
+```  
+Response format (Example):  
+```"~@review%||1||JuicyWei||I like it here||review%||2||Bobby||NO GOOD^&"```
